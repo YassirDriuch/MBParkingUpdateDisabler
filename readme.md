@@ -41,7 +41,7 @@ The tweak is designed for **arm64** devices (compatible with arm64e via ellekit)
 
 ## Support
 
-MBParkingUpdateDisabler has always been free and open‑source. If you'd like to support the development, you can contribute by opening pull requests, reporting bugs, or donating crypto. Donations help keep the project alive and fund the automatic release workflow.
+MBParkingUpdateDisabler has always been free and open‑source. If you'd like to support the development, you can contribute by opening pull requests or reporting bugs.
 
 ---
 
