@@ -1,0 +1,9 @@
+Package: com.yassir.parkingpilot.noupdate
+Name: MBParkingUpdateDisabler
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Description: Disables the update popup in ParkingPilot app and grants access to the app
+Maintainer: Yassir Driuch
+Author: Yassir Driuch
+Section: Tweaks
+Depends: ellekit (>= 1.0)
